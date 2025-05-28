@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.services
+package com.github.karollewandowski.testdeps.services
 
 import com.intellij.openapi.components.Service
 

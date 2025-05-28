@@ -1,4 +1,4 @@
-package org.jetbrains.plugins.template.toolWindow
+package com.github.karollewandowski.testdeps.toolWindow
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.runtime.getValue
@@ -16,8 +16,8 @@ import com.intellij.ui.content.ContentFactory
 import org.jetbrains.jewel.bridge.JewelComposePanel
 import org.jetbrains.jewel.ui.component.DefaultButton
 import org.jetbrains.jewel.ui.component.Text
-import org.jetbrains.plugins.template.ComposeTemplateBundle
-import org.jetbrains.plugins.template.services.MyProjectService
+import com.github.karollewandowski.testdeps.ComposeTemplateBundle
+import com.github.karollewandowski.testdeps.services.MyProjectService
 
 class MyToolWindowFactory : ToolWindowFactory, DumbAware {
 
